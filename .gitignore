@@ -1,0 +1,53 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# Environment
+*.env
+.env
+
+# Logs
+*.log
+logs/
+
+# Upload directory
+uploads/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Spring Boot
+spring-shell.log
+
+# Docker volumes
+postgres_data/
+# Frontend dependencies
+node_modules/
+
+# Frontend build files
+dist/
+build/
+
+# Environment files
+.env.*
+!.env.example
+
+# Backend generated files
+backend/target/
+
+# IDE and temporary files
+.DS_Store
+# Local-only files
+*.local
+frontend/.env
+frontend/.env.local
